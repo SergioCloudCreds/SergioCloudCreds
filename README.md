@@ -11,28 +11,20 @@
 
 <p>Completed a comprehensive SwiftUI tutorial, developing multiple views while learning the fundamentals of Swift and iOS development.</p>
 
-**Skills Covered:**
-- Swift & SwiftUI
-- UI Design & Navigation
-- State Management
-- APIs & JSON
-- Git & GitHub
-
 > **Next Step:** Applying these skills to build original iOS applications.
 
 ## Project 2 – Concert Finder
 
-<p><b>Status:</b> 🚧 In Progress</p>
+<p><b>Status:</b> ✅ Completed</p>
 <p><b>Name of Project:</b> Concert_Finder</p>
 
-<p>Currently developing a concert-finding iOS application using Swift and SwiftUI. The app aims to help users discover upcoming concerts, explore artists and find live music events. This project focuses on applying SwiftUI fundamentals to a practical application while gaining experience in app development, UI design and API integration.</p>
+<p>Completed a concert app. I completed an app for logging concerts you've been to or upcoming concerts you do not want to forget.</p>
 
-**Skills Being Developed:**
-- Swift & SwiftUI
-- UI Design & Navigation
-- API Integration & JSON
-- Data Handling
-- App Architecture
-- Git & GitHub
+## Project 3 – Login System
 
-> **Next Step:** Build and implement the core features of the Concert Finder application.
+<p><b>Status:</b> In Progress</p>
+<p><b>Name of Project:</b> Login System</p>
+
+<p>Building a login page with Email Authentication using FireBase and SwiftUI </p>
+
+
